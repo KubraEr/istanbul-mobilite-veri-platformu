@@ -1,8 +1,8 @@
 {
   "ad": "Kübra Er",
-  "unvan": "",
+  "unvan": "Bilgisayar Programcılığı öğrencisi.",
   "linkedin": "",
   "github": "https://github.com/KubraEr/istanbul-mobilite-veri-platformu",
-  "hata": "",
-  "karar": ""
+  "hata": "Yolculuk tablosu hata vermeden yanlış kolonu topluyordu. Test iki sayının farkını gösterdi, doğru kolonla düzelttim.",
+  "karar": "Yolculuk tablosu hata vermeden yanlış kolonu topluyordu. Test iki sayının farkını gösterdi, doğru kolonla düzelttim."
 }
